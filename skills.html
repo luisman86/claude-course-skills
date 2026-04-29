@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code — Available Skills</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f13;
+      color: #e2e2e8;
+      min-height: 100vh;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #cc785c;
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.15rem 0.5rem;
+      border-radius: 3px;
+      vertical-align: middle;
+      margin-left: 0.4rem;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section-title {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #cc785c;
+      border-bottom: 1px solid #2a2a35;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .card {
+      background: #1a1a22;
+      border: 1px solid #2a2a35;
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .card:hover {
+      border-color: #cc785c44;
+      background: #1e1e28;
+    }
+
+    .card-name {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 0.35rem;
+      font-family: "SFMono-Regular", Consolas, monospace;
+    }
+
+    .card-desc {
+      font-size: 0.78rem;
+      color: #999;
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Claude Code &mdash; Available Skills</h1>
+  <p>All skills loaded in the current session &middot; Generated 2026-04-22</p>
+</header>
+
+<!-- ── Built-in skills ───────────────────────────────────────── -->
+<div class="section">
+  <div class="section-title">Built-in Skills</div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-name">update-config</div>
+      <div class="card-desc">Configure the Claude Code harness via settings.json. Use for automated behaviors (hooks), permissions, environment variables, and any changes to settings.json / settings.local.json.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">keybindings-help</div>
+      <div class="card-desc">Customize keyboard shortcuts, rebind keys, add chord bindings, or modify ~/.claude/keybindings.json.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">simplify</div>
+      <div class="card-desc">Review changed code for reuse, quality, and efficiency, then fix any issues found.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">fewer-permission-prompts</div>
+      <div class="card-desc">Scan transcripts for common read-only Bash and MCP tool calls, then add a prioritized allowlist to project settings to reduce permission prompts.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">loop</div>
+      <div class="card-desc">Run a prompt or slash command on a recurring interval. Use when setting up recurring tasks, polling for status, or running something repeatedly.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">schedule</div>
+      <div class="card-desc">Create, update, list, or run scheduled remote agents on a cron schedule or once at a specific time.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api</div>
+      <div class="card-desc">Build, debug, and optimize Claude API / Anthropic SDK apps with prompt caching. Also handles migrating code between Claude model versions.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">find-skills</div>
+      <div class="card-desc">Discover and install agent skills when you ask "how do I do X", "find a skill for X", or express interest in extending capabilities.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">init</div>
+      <div class="card-desc">Initialize a new CLAUDE.md file with codebase documentation.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">review</div>
+      <div class="card-desc">Review a pull request.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">security-review</div>
+      <div class="card-desc">Complete a security review of the pending changes on the current branch.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── Project skills ─────────────────────────────────────────── -->
+<div class="section">
+  <div class="section-title">Project Skills</div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-name">frontend-design</div>
+      <div class="card-desc">Create distinctive, production-grade frontend interfaces with high design quality — web components, pages, artifacts, posters, or full applications.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">vercel-react-best-practices</div>
+      <div class="card-desc">React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">find-skills</div>
+      <div class="card-desc">Helps discover and install agent skills from the marketplace.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── Plugin skills (claude-api) ─────────────────────────────── -->
+<div class="section">
+  <div class="section-title">Plugin Skills <span class="badge">claude-api</span></div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-name">claude-api:claude-api</div>
+      <div class="card-desc">Build, debug, and optimize Claude API / Anthropic SDK apps with prompt caching. Handles model migrations.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:doc-coauthoring</div>
+      <div class="card-desc">Structured workflow for co-authoring documentation, proposals, technical specs, and decision docs.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:brand-guidelines</div>
+      <div class="card-desc">Apply Anthropic's official brand colors and typography to artifacts — slides, pages, and more.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:frontend-design</div>
+      <div class="card-desc">Create distinctive, production-grade frontend interfaces with high design quality.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:algorithmic-art</div>
+      <div class="card-desc">Create algorithmic art using p5.js with seeded randomness and interactive parameter exploration.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:canvas-design</div>
+      <div class="card-desc">Create beautiful visual art in .png and .pdf documents using a principled design philosophy.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:internal-comms</div>
+      <div class="card-desc">Write all kinds of internal communications using company-preferred formats.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:skill-creator</div>
+      <div class="card-desc">Create new skills, modify and improve existing skills, and measure skill performance via evals.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:pptx</div>
+      <div class="card-desc">Handle .pptx files — create slide decks, pitch decks, read/parse/extract content, or convert presentations.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:theme-factory</div>
+      <div class="card-desc">Toolkit for styling artifacts with a theme. Ten pre-set themes with colors/fonts for slides, docs, HTML pages, and more.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:web-artifacts-builder</div>
+      <div class="card-desc">Suite of tools for creating elaborate, multi-component HTML artifacts using React, Tailwind CSS, and shadcn/ui.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:mcp-builder</div>
+      <div class="card-desc">Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:docx</div>
+      <div class="card-desc">Create, read, edit, or manipulate Word documents (.docx files).</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:pdf</div>
+      <div class="card-desc">Read/extract text from PDFs, combine or merge multiple PDFs, split documents, or do anything else with PDF files.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:slack-gif-creator</div>
+      <div class="card-desc">Create animated GIFs optimized for Slack — constraints, validation tools, and animation concepts included.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:xlsx</div>
+      <div class="card-desc">Open, read, edit, or fix spreadsheet files (.xlsx, .xlsm, .csv, .tsv) as the primary input or output.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-name">claude-api:webapp-testing</div>
+      <div class="card-desc">Interact with and test local web applications using Playwright — verify frontend functionality, debug UI, capture screenshots.</div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
